@@ -1,0 +1,145 @@
+# =========================
+# Common
+# =========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.tmp
+*.swp
+*.bak
+*~
+*.log
+logs/
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.local
+.env.*.local
+local.properties
+*.pem
+*.key
+
+# =========================
+# Editors / IDE
+# =========================
+.idea/
+*.iml
+*.iws
+*.ipr
+.idea_modules/
+.vscode/
+.vs/
+*.sublime-workspace
+*.sublime-project
+.fleet/
+.zed/
+
+# =========================
+# Web (Browser/React)
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+.yarn/cache
+.yarn/install-state.gz
+dist/
+build/
+.next/
+.nuxt/
+.turbo/
+.parcel-cache/
+.cache/
+coverage/
+.nyc_output/
+*.tsbuildinfo
+
+# =========================
+# Android / Kotlin (Jetpack Compose)
+# =========================
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+.kotlin/
+kotlin-js-store/
+*.class
+*.jar
+*.war
+*.ear
+*.aab
+*.apk
+*.ap_
+*.dex
+hs_err_pid*
+replay_pid*
+out/
+captures/
+.cxx/
+local.properties
+
+# =========================
+# iOS / SwiftUI (Xcode)
+# =========================
+# Build generated
+DerivedData/
+build/
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+# Swift Package Manager
+.swiftpm/
+Package.resolved
+.build/
+# CocoaPods
+Pods/
+*.xcworkspace/xcshareddata/swiftpm/
+# Carthage
+Carthage/Build/
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# =========================
+# Flutter / Dart
+# =========================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+pubspec.lock
+flutter_*.png
+linked_*.ds
+unlinked.ds
+unlinked_spec.ds
+# Flutter generated
+**/generated_plugin_registrant.dart
+# iOS subdir
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+# Android subdir
+android/.gradle
+android/captures/
+android/gradlew
+android/gradlew.bat
+android/local.properties
+
+# =========================
+# Misc Builds / Caches
+# =========================
+*.dSYM.zip
+*.dSYM
+.history/
+.tmp/
+tmp/
